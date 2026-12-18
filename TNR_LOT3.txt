@@ -1,0 +1,698 @@
+
+
+Resume
+
+Cle de demande
+
+
+
+
+
+CT_TypageRL_US_10-57_012 attribuer un type PP a travers un BE cree avec toutes les donnees a une instance RL cree en non type , les deux crees via le meme evenement de creation d une instance mere PM
+
+RCC-2972
+
+
+
+
+
+CT_TypageRL_US_10-57_010 Attribuer un type PM a une instance RL deja creee via l'evenement de creation de l'instance mere PM
+
+RCC-2970
+
+
+
+
+
+CT_TypageRL_US_10-57_009 Attribuer un type PP a une instance RL deja creee via l'evenement de creation de l'instance mere PM
+
+RCC-2969
+
+
+
+
+
+CT_TypageRL_US_10-57_007 Attribuer un type PP a une instance RL deja creee via l'evenement de creation de l'instance mere PP
+
+RCC-2967
+
+
+
+
+
+CT_TypageRL_US_10-57_004 Attribuer un type PM a une instance mere RL deja creee en non typee
+
+RCC-2964
+
+
+
+
+
+CT_TypageRL_US_10-57_003 Attribuer un type PP a une instance mere RL deja creee en non typee
+
+RCC-2963
+
+
+
+
+
+CT_TypageRL_US_10-57_002 Creer une instance mere PM avec un RL non type
+
+RCC-2962
+
+
+
+
+
+CT_Fonction RIC_US_110-09 suppression des criteres de rapprochement pour une instance fille existante deja dans la BDD - appel a UPS
+
+RCC-3626
+
+
+
+
+
+CT_Fonction RIC_US_110-09 ajout des criteres de rapprochement pour une instance fille existante deja dans la BDD - appel a UPS
+
+RCC-3625
+
+
+
+
+
+CT_Fonction RIC_US_110-09 modification directe de l'instance Fille a travers l'event de creation - avec criteres minimum de rapprochement - appel a UPS
+
+RCC-3624
+
+
+
+
+
+CT_Fonction RIC_US_110-09 modification de l'instance mere PM a travers l'event de creation par l ajout d une instance fille RL =BE =PP eligible au rapprochement
+
+RCC-3623
+
+
+
+
+
+CT_Fonction RIC_US_110-09 modification de l'instance mere PP a travers l'event de creation par l ajout d une instance fille PP eligible au rapprochement
+
+RCC-3622
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Creation PP  instance Fille - sans criteres minimum de rapprochement - pas d appel a UPS
+
+RCC-3619
+
+
+
+
+
+CT_Fonction RIC_US_110-09 UPS retourne un mix d'un candidat sur et d'un candidat incertain
+
+RCC-3618
+
+
+
+
+
+CT_Fonction RIC_US_110-09 UPS retourne plusieurs rapprochements surs -> choix du meilleur score
+
+RCC-3617
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Fusion d'une instance vers le RIC auquel elle appartient deja
+
+RCC-3616
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Split successif de plusieurs instances rapprochees(bouchone)
+
+RCC-3614
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Creation PM avec criteres et eligibilite au rapprochement
+
+RCC-3613
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Creation PM non eligible au rapprochement
+
+RCC-3612
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Modification d'une instance deja rapprochee -> nouveau rapprochement sur vers un autre RIC (bouchonne)
+
+RCC-3604
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Modification d'une instance  deja rapprochee-> Ups ne retrouve aucune instance(bouchonne)
+
+RCC-3603
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Suppression de criteres de rapprochement pour une instance deja rapprochee -> appel UPS
+
+RCC-3602
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Ajout criteres de rapprochement  pour une PP existante dans la BDD - appel a UPS
+
+RCC-3601
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Modification PP -> rapprochement sur trouve apres Modification
+
+RCC-3600
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Modification PP a travers l event de modification des criteres de rapprochement- UPS appele, aucune instance retournee
+
+RCC-3599
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Modification PP a travers l event de creation avec critere de rapprochement modifie , appel UPS
+
+RCC-3598
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Creation PP -> rapprochement sur
+
+RCC-3595
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Creation PP -> instance  trouvee mais rapprochement non sur
+
+RCC-3594
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Creation PP avec criteres Minimum mais aucun rapprochement trouve
+
+RCC-3593
+
+
+
+
+
+CT_Fonction RIC_US_110-09 Creation PP sans critere minimum de rpprochement
+
+RCC-3592
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification de la Nationalite declenche l'Alignment Bypass
+
+RCC-3499
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du numero de telephone ne declenche pas l'Alignment Bypass
+
+RCC-3498
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification de l'Email ne declenche pas l'Alignment Bypass
+
+RCC-3497
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification de l'IBAN ne declenche pas l'Alignment Bypass
+
+RCC-3496
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ Country ne declenche pas l'Alignment Bypass
+
+RCC-3495
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ City ne declenche pas l'Alignment Bypass
+
+RCC-3494
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ PostCode ne declenche pas l'Alignment Bypass
+
+RCC-3493
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ Line4StreetAndPosition ne declenche pas l'Alignment Bypass
+
+RCC-3491
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ Sex ne declenche pas l'Alignment Bypass
+
+RCC-3488
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ PlaceOfBirth ne declenche pas l'Alignment Bypass
+
+RCC-3487
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ CountryOfBirth ne declenche pas l'Alignment Bypass
+
+RCC-3485
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ DateOfBirth ne declenche pas l'Alignment Bypass
+
+RCC-3484
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ UsualGivenNames ne declenche pas l'Alignment Bypass
+
+RCC-3483
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ AlternateName ne declenche pas l'Alignment Bypass
+
+RCC-3482
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ GivenNames ne declenche pas l'Alignment Bypass
+
+RCC-3481
+
+
+
+
+
+TC_FonctionRIC_110-02_Verifier que la modification du champ Surname ne declenche pas l'Alignment Bypass
+
+RCC-3480
+
+
+
+
+
+TC_15_Verifier l'eligibilite au rapprochement d'une personne physique avec Surname, UsualGivenNames, Phone Number
+
+RCC-3478
+
+
+
+
+
+TC_14_Verifier l'eligibilite au rapprochement d'une personne physique avec  Surname, UsualGivenNames, Email
+
+RCC-3477
+
+
+
+
+
+TC_13_Verifier l'eligibilite au rapprochement d'une personne physique avec Surname, UsualGivenNames, IBAN
+
+RCC-3476
+
+
+
+
+
+TC_12_Verifier l'eligibilite au rapprochement d'une personne physique avec Surname, UsualGivenNames, Line 4 Street and Position, post Code, city, Country
+
+RCC-3475
+
+
+
+
+
+TC_11_Verifier l'eligibilite au rapprochement d'une personne physique avec Surname, UsualGivenNames, Line 4 Street and Position, Post Code
+
+RCC-3474
+
+
+
+
+
+TC_10_Verifier l'eligibilite au rapprochement d'une personne physique avec Surname, UsualGivenNames, PlaceOfBirth
+
+RCC-3473
+
+
+
+
+
+TC_09_Verifier l'eligibilite au rapprochement d'une personne physique avec Surname, UsualGivenName, dateOfBirth
+
+RCC-3472
+
+
+
+
+
+TC_08_Verifier la non-eligibilite au rapprochement d'une personne physique avec Surname, UsualGivenNames, Line 4 Street and Position, post Code, city
+
+RCC-3471
+
+
+
+
+
+TC_07_Verifier la non-eligibilite au rapprochement d'une personne physique avec Surname et UsualGivenName
+
+RCC-3470
+
+
+
+
+
+TC_06_Verifier la non-eligibilite au rapprochement d'une personne physique avec AlternateName et UsualGivenName
+
+RCC-3469
+
+
+
+
+
+TC_05_Verifier la non-eligibilite au rapprochement d'une personne physique avec alternateName et GivenNames
+
+RCC-3468
+
+
+
+
+
+TC_04_Verifier la non-eligibilite au rapprochement d'une personne physique avec Surname et Given Names
+
+RCC-3467
+
+
+
+
+
+TC_03_Verifier la non-eligibilite au rapprochement d'une personne physique avec GivenNames, la date et le lieu de naissance
+
+RCC-3466
+
+
+
+
+
+TC_02_Verifier la non-eligibilite au rapprochement d'une personne physique avec surname, la date et le lieu de naissance
+
+RCC-3465
+
+
+
+
+
+TC_01_Verifier la non-eligibilite au rapprochement d'une personne physique avec date et lieu de naissance
+
+RCC-3464
+
+
+
+
+
+TC-5-14 Refus de modification de la situation financière incomplète
+
+RCC-4503
+
+
+
+
+
+TC-5-14 Modification de la situation financière avec champs obligatoires
+
+RCC-4504
+
+
+
+
+
+TC-5-14 Modification de la situation financière existante
+
+RCC-4505
+
+
+
+
+
+TC-5-14 Refus de modification de la situation financière inexistante
+
+RCC-4506
+
+
+
+
+
+TC-5-14 Refus de modification de la situation professionnelle incomplète
+
+RCC-4507
+
+
+
+
+
+TC-5-14 Modification de la situation professionnelle avec champs obligatoires
+
+RCC-4508
+
+
+
+
+
+TC-5-14 Modification de la situation professionnelle existante
+
+RCC-4509
+
+
+
+
+
+TC-5-14 Refus de modification de la situation professionnelle inexistante
+
+RCC-4510
+
+
+
+
+
+TC-5-14 Vérifier le refus de suppression d’une situation financière lorsqu’un champ obligatoire est absent
+
+RCC-4523
+
+
+
+
+
+TC-5-14 Vérifier la suppression d’une situation financière avec tous les champs obligatoires renseignés
+
+RCC-4524
+
+
+
+
+
+TC-5-14 Vérifier la suppression d’une situation financière existante
+
+RCC-4525
+
+
+
+
+
+TC-5-14 Vérifier le refus de suppression d’une situation financière inexistante
+
+RCC-4526
+
+
+
+
+
+TC-5-14 Vérifier le refus de suppression d’un moyen de contact lorsqu’un champ obligatoire est absent
+
+RCC-4515
+
+
+
+
+
+TC-5-14 Vérifier la suppression d’un moyen de contact avec tous les champs obligatoires renseignés
+
+RCC-4516
+
+
+
+
+
+TC-5-14 Vérifier la suppression d’un moyen de contact existant
+
+RCC-4517
+
+
+
+
+
+TC-5-14 Vérifier le refus de suppression d’un moyen de contact inexistant
+
+RCC-4518
+
+
+
+
+
+TC-5-14 Vérifier le refus de suppression d’un rôle contractuel lorsqu’un champ obligatoire est absent
+
+RCC-4519
+
+
+
+
+
+TC-5-14 Vérifier la suppression d’un rôle contractuel avec tous les champs obligatoires renseignés
+
+RCC-4520
+
+
+
+
+
+TC-5-14 Vérifier la suppression d’un rôle contractuel existant
+
+RCC-4521
+
+
+
+
+
+TC-5-14 Vérifier le refus de suppression d’un rôle contractuel inexistant
+
+RCC-4522
+
+
+
+
+
+TC-5-14 Vérifier le refus de suppression d’une information d’identité inexistante
+
+RCC-4530
+
+
+
+
+
+TC-5-14 Vérifier la suppression d’une information d’identité avec tous les champs obligatoires renseignés
+
+RCC-4528
+
+
+
+
+
+TC-5-14 Vérifier le refus de suppression d’une information d’identité lorsqu’un champ obligatoire est absent
+
+RCC-4527
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
